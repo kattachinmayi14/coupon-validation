@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Coupon Code Registration</title>
+</head>
+<body>
+    <h2>Customer Coupon Registration</h2>
+    <form onsubmit="return validateForm()">
+        <label>Name:</label>
+        <input type="text" id="name" required>
+        <br><br>
+        <label>Code:</label>
+        <input type="text" id="code" minilen=6 required>
+        <br><br>
+        <button >Submit</button>
+        <p id="message"></p>
+
+    </form>
+
+    <script>
+        function validateForm() {
+
+            let name = document.getElementById("name").value;
+            let code = document.getElementById("code").value;
+            let message = document.getElementById("message");
+
+            if (code === "SAVE20") {
+                alert("submitted");
+                return true;
+            }
+            else{
+                alert("error in code");
+                return false;
+            }
+        }
+    </script>
+
+</body>
+</html>
